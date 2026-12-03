@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "VIVAFIRE | Fire Protection Solutions",
-  description: "VIVAFIRE - Fire Protection and Safety Solutions",
+  title: "VIVAFIRE ",
+  description: "VIVAFIRE",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
