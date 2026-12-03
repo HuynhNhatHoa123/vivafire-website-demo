@@ -768,126 +768,209 @@ export default function GioiThieuPage() {
 </section>
 
 
-     {/* 07. FOOTER */}
-      <footer className="bg-[#19202B] py-12 text-white sm:py-14">
-        <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr] lg:gap-10">
-            <div>
-              <Link
-                href="/"
-                className="inline-flex items-center"
-                aria-label="VIVAFIRE - Trang chủ"
-              >
-                <img
-                  src="/images/vivafire/logo-vivafire.png"
-                  alt="VIVAFIRE"
-                  className="h-12 w-auto max-w-[230px] object-contain object-left"
-                />
-              </Link>
+    
+{/* FOOTER */}
+<footer className="bg-[#19202B] py-12 text-white sm:py-14">
+  <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr] lg:gap-10">
 
-              <p className="mt-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#B9C0CA]">
-                Giải pháp kỹ thuật PCCC
-              </p>
+      {/* CỘT 1: LOGO VÀ GIỚI THIỆU */}
+      <div>
+        <Link
+          href="/"
+          className="inline-flex items-center"
+          aria-label="VIVAFIRE - Trang chủ"
+        >
+          <img
+            src="/images/vivafire/logo-vivafire.png"
+            alt="VIVAFIRE"
+            className="h-12 w-auto max-w-[230px] object-contain object-left"
+          />
+        </Link>
 
-              <p className="mt-4 max-w-[40ch] text-[15px] leading-6 text-[#B9C0CA]">
-                Kỷ luật trong thực thi, năng lực trong kỹ thuật và chính trực
-                trong từng cam kết.
-              </p>
-            </div>
+        <p className="mt-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#B9C0CA]">
+          Giải pháp kỹ thuật PCCC
+        </p>
 
-            <div>
-              <h3 className="mb-3.5 text-[15px] font-bold">Khám phá</h3>
-              <ul className="grid gap-2.5 text-[15px] text-[#B9C0CA]">
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/san-pham">
-                    Sản phẩm
-                  </Link>
-                </li>
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/giai-phap">
-                    Giải pháp
-                  </Link>
-                </li>
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/dich-vu">
-                    Dịch vụ
-                  </Link>
-                </li>
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/du-an">
-                    Dự án
-                  </Link>
-                </li>
-              </ul>
-            </div>
+        <p className="mt-4 max-w-[40ch] text-[15px] leading-6 text-[#B9C0CA]">
+          Kỷ luật trong thực thi, năng lực trong kỹ thuật và
+          chính trực trong từng cam kết.
+        </p>
+      </div>
 
-            <div>
-              <h3 className="mb-3.5 text-[15px] font-bold">Về VIVAFIRE</h3>
-              <ul className="grid gap-2.5 text-[15px] text-[#B9C0CA]">
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/gioi-thieu">
-                    Giới thiệu công ty
-                  </Link>
-                </li>
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/tai-lieu">
-                    Tài liệu kỹ thuật
-                  </Link>
-                </li>
-                <li>
-                  <Link className="transition hover:text-[#FF8B14]" href="/lien-he">
-                    Liên hệ
-                  </Link>
-                </li>
-              </ul>
-            </div>
+      {/* CỘT 2: KHÁM PHÁ */}
+      <div>
+        <h3 className="mb-3.5 text-[15px] font-bold">
+          Khám phá
+        </h3>
 
-            <div>
-              <h3 className="mb-3.5 text-[15px] font-bold">
-                Thông tin liên hệ
-              </h3>
+        <ul className="grid gap-2.5 text-[15px] text-[#B9C0CA]">
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/san-pham"
+            >
+              Sản phẩm
+            </Link>
+          </li>
 
-              <ul className="grid gap-2.5 break-words break-words text-sm leading-6 text-[#B9C0CA]">
-                <li>
-                  <strong className="font-semibold text-white">
-                    Công ty Cổ phần Dịch vụ Công nghệ VIVAFIRE
-                  </strong>
-                </li>
-                <li>
-                  Địa chỉ: 94 Lê Thị Ánh, Phường Đông Hưng Thuận, TP. Hồ Chí Minh
-                </li>
-                <li>
-                  Tel:{" "}
-                  <a
-                    href="tel:02838832325"
-                    className="transition hover:text-[#FF8B14]"
-                  >
-                    028.38832325
-                  </a>
-                </li>
-                <li>
-                  Email:{" "}
-                  <a
-                    href="mailto:commercial@vivafires.com"
-                    className="transition hover:text-[#FF8B14]"
-                  >
-                    commercial@vivafires.com
-                  </a>
-                </li>
-                <li>Website: www.vivafire.vn</li>
-                <li>MST: 0316732553</li>
-              </ul>
-            </div>
-          </div>
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/giai-phap"
+            >
+              Giải pháp
+            </Link>
+          </li>
 
-          <div className="mt-10 flex flex-wrap justify-between gap-2 border-t border-white/10 pt-4 text-xs leading-5 text-[#B9C0CA]">
-            <span>© 2026 VIVAFIRE. All rights reserved.</span>
-            <span>
-              
-            </span>
-          </div>
-        </div>
-      </footer>
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/dich-vu"
+            >
+              Dịch vụ
+            </Link>
+          </li>
+
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/du-an"
+            >
+              Dự án
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* CỘT 3: VỀ VIVAFIRE */}
+      <div>
+        <h3 className="mb-3.5 text-[15px] font-bold">
+          Về VIVAFIRE
+        </h3>
+
+        <ul className="grid gap-2.5 text-[15px] text-[#B9C0CA]">
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/gioi-thieu"
+            >
+              Giới thiệu công ty
+            </Link>
+          </li>
+
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/tai-lieu"
+            >
+              Tài liệu kỹ thuật
+            </Link>
+          </li>
+
+          <li>
+            <Link
+              className="transition-colors hover:text-[#FF8B14]"
+              href="/lien-he"
+            >
+              Liên hệ
+            </Link>
+          </li>
+        </ul>
+      </div>
+
+      {/* CỘT 4: THÔNG TIN LIÊN HỆ */}
+      <div>
+        <h3 className="mb-4 text-[15px] font-bold">
+          Thông tin liên hệ
+        </h3>
+
+        <ul className="grid gap-3 break-words text-sm leading-6 text-[#B9C0CA]">
+
+          <li>
+            <strong className="font-semibold leading-6 text-white">
+              CÔNG TY CỔ PHẦN DỊCH VỤ CÔNG NGHỆ VIVAFIRE
+            </strong>
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              Địa chỉ:
+            </span>{" "}
+            94 Lê Thị Ánh, Phường Đông Hưng Thuận,
+            TP. Hồ Chí Minh
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              Văn phòng giao dịch:
+            </span>{" "}
+            27/4 Trường Chinh, P. Đông Hưng Thuận,
+            TP. Hồ Chí Minh
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              Tel:
+            </span>{" "}
+            <a
+              href="tel:0357888246"
+              className="transition-colors hover:text-[#FF8B14]"
+            >
+              0357.888.246
+            </a>
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              Email:
+            </span>{" "}
+            <a
+              href="mailto:commercial@vivafires.com"
+              className="break-all transition-colors hover:text-[#FF8B14]"
+            >
+              commercial@vivafires.com
+            </a>
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              Website:
+            </span>{" "}
+            <a
+              href="https://vivafires.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[#FF8B14]"
+            >
+              www.vivafires.com
+            </a>
+          </li>
+
+          <li>
+            <span className="font-medium text-white">
+              MST:
+            </span>{" "}
+            0316732553
+          </li>
+
+        </ul>
+      </div>
+    </div>
+
+    {/* BẢN QUYỀN */}
+    <div className="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-5 text-xs leading-5 text-[#B9C0CA] sm:flex-row sm:items-center">
+      <span>
+        © 2026 VIVAFIRE. All rights reserved.
+      </span>
+
+      <span>
+        Danh mục sản phẩm · Catalogue nội bộ
+      </span>
+    </div>
+  </div>
+</footer>
+
 
       {/* MOBILE CONTACT BAR */}
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-[#E6E6E4] bg-white/95 p-2 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur sm:hidden">
