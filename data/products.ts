@@ -13,7 +13,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-XX"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -34,7 +34,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-XS"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -55,7 +55,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-XH"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -76,7 +76,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-XY"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -97,7 +97,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-ZH"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -118,7 +118,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-ZX"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -139,7 +139,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-KDM"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -160,7 +160,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-NG-KDJ"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -181,7 +181,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-20"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -201,7 +201,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-05"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -221,7 +221,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-37"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -241,7 +241,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-JH"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -261,7 +261,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-JJ"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -281,7 +281,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-18"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -301,7 +301,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-50"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -321,7 +321,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-17"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -341,7 +341,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-16"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -361,7 +361,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-11"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -381,7 +381,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-08"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -401,7 +401,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-06"
     ],
-    "category": "1. Cửa thép",
+    "category": "Cửa thép",
     "brand": "VIVADOORS",
     "description": "Cửa thép thường 1 cánh mở 1 chiều, cánh dày 50 mm hoặc 67 mm, lõi giấy tổ ong HoneyComb cách âm cách nhiệt, sơn tĩnh điện; dòng NG hiện đại tối giản (8 mẫu), dòng JP vân gỗ cổ điển (12 mẫu).",
     "specification": "",
@@ -421,7 +421,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-FD01"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -442,7 +442,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-FD02"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -463,7 +463,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-FD03"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -484,7 +484,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-FD04"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -505,7 +505,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-FD05"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -526,7 +526,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VDD-AS2"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -547,7 +547,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-AS3"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -568,7 +568,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-AS5"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -589,7 +589,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-25"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -610,7 +610,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-JP-02"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -631,7 +631,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VDD-D-02"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -652,7 +652,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-01"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -673,7 +673,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VDD-D-01"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -694,7 +694,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVD-04"
     ],
-    "category": "2. Cửa chống cháy",
+    "category": "Cửa chống cháy",
     "brand": "VIVADOORS",
     "description": "Cửa thép chống cháy 1 cánh và 2 cánh, cấp chịu lửa EI 60 / 70 / 90 / 120, lõi ERON MGO, sơn tĩnh điện ghi sáng hoặc vân gỗ. Hợp chuẩn TCVN 9366-2:2012, đã kiểm định EI 60 và EI 90.",
     "specification": "Theo bảng cấp EI (tr.11)",
@@ -713,7 +713,7 @@ export const products: CatalogProduct[] = [
     "title": "Cửa cuốn chống cháy VIVADOORS",
     "model": "Chưa có mã trong Excel",
     "codes": [],
-    "category": "3. Cửa cuốn, màn ngăn cháy",
+    "category": "Cửa cuốn, màng ngăn cháy",
     "brand": "VIVADOORS",
     "description": "Cửa cuốn thép chống cháy 60–120 phút cho văn phòng, trung tâm thương mại, nhà xưởng, kho hàng, tầng hầm và khu kỹ thuật.",
     "specification": "Khả năng ngăn lửa: 60 đến 120 phút. Nan cửa: nan cuốn thép dày 0,8 mm, cấu tạo 6 lớp chống nhiệt; độ dày 0,8–1,2 mm tùy mẫu. Trục cuốn: Ø113,5 × 2,5 mm chịu lực. Ray dẫn hướng: thép 120×125×1,2 mm, nhồi bông gốm MGO chống cháy. Khung kỹ thuật: thép hộp 40×40×1,4 mm. Bao che kỹ thuật: thép tấm 1,0 mm, bọc bông gốm 128 kg/m³ cách nhiệt. Vật liệu / bề mặt: thép mạ kẽm, sơn tĩnh điện chống gỉ, màu ghi RAL 7032. Động cơ: xích 220V/50Hz. Ứng dụng: tòa nhà văn phòng, trung tâm thương mại; nhà xưởng, kho hàng; tầng hầm, gara, khu vực kỹ thuật.",
@@ -733,7 +733,7 @@ export const products: CatalogProduct[] = [
       "VVS10-1",
       "VVS10-1A"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm\n\nMã hàng:\n• VVS10-1: 1 gang 1 way switch\n• VVS10-1A: 1 gang 2 way switch",
@@ -754,7 +754,7 @@ export const products: CatalogProduct[] = [
       "VVS10-2",
       "VVS10-2A"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm\n\nMã hàng:\n• VVS10-2: 2 gang 1 way switch\n• VVS10-2A: 2 gang 2 way switch",
@@ -775,7 +775,7 @@ export const products: CatalogProduct[] = [
       "VVS10-3",
       "VVS10-3A"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm\n\nMã hàng:\n• VVS10-3: 3 gang 1 way switch\n• VVS10-3A: 3 gang 2 way switch",
@@ -796,7 +796,7 @@ export const products: CatalogProduct[] = [
       "VVS10-4",
       "VVS10-4A"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm\n\nMã hàng:\n• VVS10-4: 4 gang 1 way switch\n• VVS10-4A: 4 gang 2 way switch",
@@ -816,7 +816,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-ML"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -836,7 +836,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-33"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -856,7 +856,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-CM"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -876,7 +876,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-1-CM100W"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -896,7 +896,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-TS"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -916,7 +916,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-1-TS100W"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -936,7 +936,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-B"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; phím 2.0 mm; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -956,7 +956,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-0-5"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -976,7 +976,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-1-3"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -996,7 +996,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-1-5"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1016,7 +1016,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-5-USB+C"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1036,7 +1036,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-1-3USB+C"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1056,7 +1056,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-PC2"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1076,7 +1076,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-U-HD"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1096,7 +1096,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-KC"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1116,7 +1116,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-DC"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1136,7 +1136,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-BS"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1156,7 +1156,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVS10-BJ"
     ],
-    "category": "1. Công tắc, ổ cắm",
+    "category": "Công tắc, ổ cắm",
     "brand": "VIVAIO",
     "description": "Mặt công tắc siêu mỏng 6,5 mm không viền, 4 màu, đủ công tắc 1–4 gang, dimmer, quạt, ổ cắm đa năng, USB/Type-C, data và bộ khách sạn.",
     "specification": "Mặt 6.5 mm không viền; 4 màu White/Gold/Grey/Black; đế 86×86 mm",
@@ -1178,7 +1178,7 @@ export const products: CatalogProduct[] = [
       "VVA2U248",
       "VVA3U248"
     ],
-    "category": "3. Cáp mạng",
+    "category": "Cáp mạng",
     "brand": "VIVAIO",
     "description": "Cáp CAT6 4 đôi 24AWG, lõi chữ X, băng thông 250 MHz (mở rộng 350 MHz), vỏ PVC / LSZH / PE ngoài trời, cuộn 305 m.",
     "specification": "8 lõi 24AWG, 4 đôi xoắn, lõi chữ X; 1–250 MHz (mở rộng 350 MHz); ISO/IEC 11801, ANSI/TIA-568.2-D\n\nMã hàng:\n• VVA1U248: VIVAIO CAT6 4 pair U/UTP Cable (24AWG, 305m, Unshielded, PVC, BLUE)\n• VVA2U248: VIVAIO CAT6 4 pair U/UTP Cable (24AWG, 305m, Unshielded, LSZH, PURPLE)\n• VVA3U248: VIVAIO CAT6 4 pair U/UTP Cable (24AWG, 305m, Unshielded, PE, BLACK Outdoor)",
@@ -1204,7 +1204,7 @@ export const products: CatalogProduct[] = [
       "VVD2U243",
       "VVD2U245"
     ],
-    "category": "4. Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+    "category": "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
     "brand": "VIVAIO",
     "description": "Patch cord CAT6, patch panel CAT5e/6 24–48 port, keystone CAT6 unshielded/shielded, mặt nạ và đế âm 86.",
     "specification": "U/UTP 24AWG lõi bện; đầu mạ vàng; đường kính 3.8 mm; ISO/IEC 11801, ANSI/TIA-568.2-D, IEC 61156-6\n\nMã hàng:\n• VVD1U241: CAT6 U/UTP Patch Cord, PVC, BLUE, 1m\n• VVD1U242: CAT6 U/UTP Patch Cord, PVC, BLUE, 2m\n• VVD1U243: CAT6 U/UTP Patch Cord, PVC, BLUE, 3m\n• VVD1U245: CAT6 U/UTP Patch Cord, PVC, BLUE, 5m\n• VVD2U241: CAT6 U/UTP Patch Cord, LSZH, BLUE, 1m\n• VVD2U242: CAT6 U/UTP Patch Cord, LSZH, BLUE, 2m\n• VVD2U243: CAT6 U/UTP Patch Cord, LSZH, BLUE, 3m\n• VVD2U245: CAT6 U/UTP Patch Cord, LSZH, BLUE, 5m",
@@ -1226,7 +1226,7 @@ export const products: CatalogProduct[] = [
       "VVP2U241",
       "VVP2U482"
     ],
-    "category": "4. Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+    "category": "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
     "brand": "VIVAIO",
     "description": "Patch cord CAT6, patch panel CAT5e/6 24–48 port, keystone CAT6 unshielded/shielded, mặt nạ và đế âm 86.",
     "specification": "Keystone tháo rời, snap-in; có cable manager phía sau; ANSI/TIA 568.2-D, ISO/IEC 11801 Class E\n\nMã hàng:\n• VVP1U241: CAT5e 24 port Patch Panel (Unshielded, Loaded, 1U)\n• VVP1U482: CAT5e 48 port Patch Panel (Unshielded, Loaded, 2U)\n• VVP2U241: CAT6 24 port Patch Panel (Unshielded, Loaded, 1U)\n• VVP2U482: CAT6 48 port Patch Panel (Unshielded, Loaded, 2U)",
@@ -1245,7 +1245,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVJ6UW"
     ],
-    "category": "4. Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+    "category": "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
     "brand": "VIVAIO",
     "description": "Patch cord CAT6, patch panel CAT5e/6 24–48 port, keystone CAT6 unshielded/shielded, mặt nạ và đế âm 86.",
     "specification": "Nắp trong suốt chống bụi; tiếp điểm mạ vàng; ANSI/TIA 568.2-D Cat6",
@@ -1264,7 +1264,7 @@ export const products: CatalogProduct[] = [
     "codes": [
       "VVJ6SS"
     ],
-    "category": "4. Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+    "category": "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
     "brand": "VIVAIO",
     "description": "Patch cord CAT6, patch panel CAT5e/6 24–48 port, keystone CAT6 unshielded/shielded, mặt nạ và đế âm 86.",
     "specification": "Chống nhiễu 360°; tự tiếp đất; bấm không cần dụng cụ; ANSI/TIA 568.2-D Cat6",
@@ -1285,7 +1285,7 @@ export const products: CatalogProduct[] = [
       "VVH2",
       "VVI86"
     ],
-    "category": "4. Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+    "category": "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
     "brand": "VIVAIO",
     "description": "Patch cord CAT6, patch panel CAT5e/6 24–48 port, keystone CAT6 unshielded/shielded, mặt nạ và đế âm 86.",
     "specification": "ABS, màu trắng, nắp chống bụi, dùng với đế 86\n\nMã hàng:\n• VVH1: 1 port faceplate, Shuttered (with label management 86 x 86 mm)\n• VVH2: 2 port faceplate, Shuttered (with label management 86 x 86 mm)\n• VVI86: Back Box (86 x 86 x 32 mm)",
@@ -1309,7 +1309,7 @@ export const products: CatalogProduct[] = [
       "VVC3IXX",
       "VVC4IXX"
     ],
-    "category": "5. Cáp quang",
+    "category": "Cáp quang",
     "brand": "VIVAIO",
     "description": "Cáp quang trong nhà tight-buffered và cáp quang ngoài trời phi kim loại, OS2 / OM2 / OM3 / OM4, 1–144 core.",
     "specification": "Fiber core 1–96; tight buffer PVC 0.9mm; aramid yarn; vỏ LSZH; ITU-T G.651/G.652/G.657\n\nMã hàng:\n• VVC1IXX: Indoor Tight Buffer Optical Fiber Cable, XX core, OS2, LSZH\n• VVC2IXX: Indoor Tight Buffer Optical Fiber Cable, XX core, OM2, LSZH\n• VVC3IXX: Indoor Tight Buffer Optical Fiber Cable, XX core, OM3, LSZH\n• VVC4IXX: Indoor Tight Buffer Optical Fiber Cable, XX core, OM4, LSZH",
@@ -1332,7 +1332,7 @@ export const products: CatalogProduct[] = [
       "VVC3OXX",
       "VVC4OXX"
     ],
-    "category": "5. Cáp quang",
+    "category": "Cáp quang",
     "brand": "VIVAIO",
     "description": "Cáp quang trong nhà tight-buffered và cáp quang ngoài trời phi kim loại, OS2 / OM2 / OM3 / OM4, 1–144 core.",
     "specification": "Fiber core 2–144; loose tube; FRP; vỏ PE đen; duct/aerial (not self-supporting)\n\nMã hàng:\n• VVC1OXX: Outdoor Non-Metallic Optical Fiber Cable, XX core OS2, PE\n• VVC2OXX: Outdoor Non-Metallic Optical Fiber Cable, XX core OM2, PE\n• VVC3OXX: Outdoor Non-Metallic Optical Fiber Cable, XX core OM3, PE\n• VVC4OXX: Outdoor Non-Metallic Optical Fiber Cable, XX core OM4, PE",
@@ -1356,7 +1356,7 @@ export const products: CatalogProduct[] = [
       "VVOS964",
       "VVOR1448"
     ],
-    "category": "6. ODF (hộp phối quang)",
+    "category": "ODF (hộp phối quang)",
     "brand": "VIVAIO",
     "description": "Hộp phối quang 19\" kiểu cố định và kiểu hàn nối, 24–144 port, dùng adaptor SC/FC/LC/ST.",
     "specification": "Khung kim loại 19\"; dùng adaptor SC/FC/LC/ST; IL ≤0.3 dB, RL ≥45 dB\n\nMã hàng:\n• VVOR241: 24 port Fixed type ODF (Universal for 24 SC, ST, FC, 48 duplex LC, adaptor unloaded, 1U)\n• VVOS241: 24 port Splice style ODF (1U)\n• VVOS482: 48 port Splice style ODF (2U)\n• VVOS723: 72 port Splice style ODF (3U)\n• VVOS964: 96 port Splice style ODF (4U)\n• VVOR1448: 144 port Fixed style ODF (8U)",
@@ -1399,7 +1399,7 @@ export const products: CatalogProduct[] = [
       "VVE3DSLLS3",
       "VVE4DSLLS3"
     ],
-    "category": "7. Phụ kiện quang (dây nhảy, pigtail, adapter)",
+    "category": "Phụ kiện quang (dây nhảy, pigtail, adapter)",
     "brand": "VIVAIO",
     "description": "Dây nhảy quang SC/LC simplex–duplex, pigtail SC/LC UPC–APC và adaptor quang, OS2 / OM2 / OM3 / OM4.",
     "specification": "Vỏ LSZH; vàng (SM) / cam (MM); OD 2.8 mm; IEC 61754, IEC 61300\n\nMã hàng:\n• VVE1SSCLS3: VIVAIO 3m SC-SC OS2 9/125 Single Mode Simplex Fiber Patch Cable\n• VVE2SSCLS3: VIVAIO 3m SC-SC OM2 50/125 Multimode Simplex Fiber Patch Cable\n• VVE3SSCLS3: VIVAIO 3m SC-SC OM3 50/125 Multimode Simplex Fiber Patch Cable\n• VVE4SSCLS3: VIVAIO 3m SC-SC OM4 50/125 Multimode Simplex Fiber Patch Cable\n• VVE1DSCLS3: VIVAIO 3m SC-SC 9/125 Single Mode Duplex Fiber Patch Cable\n• VVE2DSCLS3: VIVAIO 3m SC-SC OM2 50/125 Multimode Duplex Fiber Patch Cable\n• VVE3DSCLS3: VIVAIO 3m SC-SC OM3 50/125 Multimode Duplex Fiber Patch Cable\n• VVE4DSCLS3: VIVAIO 3m SC-SC OM4 50/125 Multimode Duplex Fiber Patch Cable\n• VVE1SLCLS3: VIVAIO 3m LC-LC OS2 9/125 Single Mode Simplex Fiber Patch Cable\n• VVE2SLCLS3: VIVAIO 3m LC-LC OM2 50/125 Multimode Simplex Fiber Patch Cable\n• VVE3SLCLS3: VIVAIO 3m LC-LC OM3 50/125 Multimode Simplex Fiber Patch Cable\n• VVE4SLCLS3: VIVAIO 3m LC-LC OM4 50/125 Multimode Simplex Fiber Patch Cable\n• VVE1DLCLS3: VIVAIO 3m LC-LC OS2 9/125 Single Mode Duplex Fiber Patch Cable\n• VVE2DLCLS3: VIVAIO 3m LC-LC OM2 50/125 Multimode Duplex Fiber Patch Cable\n• VVE3DLCLS3: VIVAIO 3m LC-LC OM3 50/125 Multimode Duplex Fiber Patch Cable\n• VVE4DLCLS3: VIVAIO 3m LC-LC OM4 50/125 Multimode Duplex Fiber Patch Cable\n• VVE1SSLLS3: VIVAIO 3m SC-LC OS2 9/125 Single Mode Simplex Fiber Patch Cable\n• VVE2SSLLS3: VIVAIO 3m SC-LC OM2 50/125 Multimode Simplex Fiber Patch Cable\n• VVE3SSLLS3: VIVAIO 3m SC-LC OM3 50/125 Multimode Simplex Fiber Patch Cable\n• VVE4SSLLS3: VIVAIO 3m SC-LC OM4 50/125 Multimode Simplex Fiber Patch Cable\n• VVE1DSLLS3: VIVAIO 3m SC-LC OS2 9/125 Single Mode Duplex Fiber Patch Cable\n• VVE2DSLLS3: VIVAIO 3m SC-LC OM2 50/125 Multimode Duplex Fiber Patch Cable\n• VVE3DSLLS3: VIVAIO 3m SC-LC OM3 50/125 Multimode Duplex Fiber Patch Cable\n• VVE4DSLLS3: VIVAIO 3m SC-LC OM4 50/125 Multimode Duplex Fiber Patch Cable",
@@ -1428,7 +1428,7 @@ export const products: CatalogProduct[] = [
       "VVF1LALS1",
       "VVF1SALS1"
     ],
-    "category": "7. Phụ kiện quang (dây nhảy, pigtail, adapter)",
+    "category": "Phụ kiện quang (dây nhảy, pigtail, adapter)",
     "brand": "VIVAIO",
     "description": "Dây nhảy quang SC/LC simplex–duplex, pigtail SC/LC UPC–APC và adaptor quang, OS2 / OM2 / OM3 / OM4.",
     "specification": "Vỏ LSZH; IEC 61754, IEC 61300\n\nMã hàng:\n• VVF1SCLS1: VIVAIO 1m SC/UPC 9/125 Single Mode Simplex Fiber Pigtail\n• VVF2SCLS1: VIVAIO 1m SC/UPC OM2 50/125 Multimode Simplex Fiber Pigtail\n• VVF3SCLS1: VIVAIO 1m SC/UPC OM3 50/125 Multimode Simplex Fiber Pigtail\n• VVF4SCLS1: VIVAIO 1m SC/UPC OM4 50/125 Multimode Simplex Fiber Pigtail\n• VVF1LCLS1: VIVAIO 1m LC/UPC 9/125 Single Mode Simplex Fiber Pigtail\n• VVF2LCLS1: VIVAIO 1m LC/UPC OM2 50/125 Multimode Simplex Fiber Pigtail\n• VVF3LCLS1: VIVAIO 1m LC/UPC OM3 50/125 Multimode Simplex Fiber Pigtail\n• VVF4LCLS1: VIVAIO 1m LC/UPC OM4 50/125 Multimode Simplex Fiber Pigtail\n• VVF1LALS1: VIVAIO 1m LC/APC 9/125 Single Mode Simplex Fiber Pigtail\n• VVF1SALS1: VIVAIO 1m SC/APC 9/125 Single Mode Simplex Fiber Pigtail",
@@ -1458,7 +1458,7 @@ export const products: CatalogProduct[] = [
       "VVG1D1U",
       "VVG1D1A"
     ],
-    "category": "7. Phụ kiện quang (dây nhảy, pigtail, adapter)",
+    "category": "Phụ kiện quang (dây nhảy, pigtail, adapter)",
     "brand": "VIVAIO",
     "description": "Dây nhảy quang SC/LC simplex–duplex, pigtail SC/LC UPC–APC và adaptor quang, OS2 / OM2 / OM3 / OM4.",
     "specification": "IL ≤0.2 dB (SM) / ≤0.1 dB (MM); IEC 61754\n\nMã hàng:\n• VVG2S0U: SC/UPC MM simplex adaptor\n• VVG2D0U: SC/UPC MM duplex adaptor\n• VVG2S0A: SC/APC MM simplex adaptor\n• VVG1S0U: SC/UPC SM simplex adaptor\n• VVG1D0U: SC/UPC SM duplex adaptor\n• VVG1S0A: SC/APC SM simplex adaptor\n• VVG1D0A: SC/APC SM duplex adaptor\n• VVG2D1U: LC/UPC MM duplex adaptor\n• VVG2D1A: LC/APC MM duplex adaptor\n• VVG1D1U: LC/UPC SM duplex adaptor\n• VVG1D1A: LC/APC SM duplex adaptor",
@@ -1481,7 +1481,7 @@ export const products: CatalogProduct[] = [
       "VVR21255O",
       "VVR21256O"
     ],
-    "category": "8. Tủ rack",
+    "category": "Tủ rack",
     "brand": "VIVAIO",
     "description": "Tủ rack treo tường 6–12U và tủ data center 15–42U, thép SPCC sơn tĩnh điện, cửa lưới hoặc mica.",
     "specification": "SPCC; cửa trước lưới / mica; sơn tĩnh điện; trắng sữa / đen; tải tĩnh 50–80 kg; IEC 60297-3-100\n\nMã hàng:\n• VVR2654O: Wall Cabinet 6U (550×400×350 mm W×D×H)\n• VVR2656O: Wall Cabinet 6U (550×600×350 mm W×D×H)\n• VVR29545O: Wall Cabinet 9U (550×450×480 mm W×D×H)\n• VVR21055O: Wall Cabinet 10U (550×500×530 mm W×D×H)\n• VVR21056O: Wall Cabinet 10U (550×600×530 mm W×D×H)\n• VVR21255O: Wall Cabinet 12U (550×500×620 mm W×D×H)\n• VVR21256O: Wall Cabinet 12U (550×600×620 mm W×D×H)",
@@ -1517,7 +1517,7 @@ export const products: CatalogProduct[] = [
       "VVR14288S",
       "VVR142810S"
     ],
-    "category": "8. Tủ rack",
+    "category": "Tủ rack",
     "brand": "VIVAIO",
     "description": "Tủ rack treo tường 6–12U và tủ data center 15–42U, thép SPCC sơn tĩnh điện, cửa lưới hoặc mica.",
     "specification": "SPCC, tháo rời; 2 cặp ray 19\" EIA; cửa trước lưới / mica; đen; tải tĩnh 150–1000 kg; kèm bánh xe, chân tăng, quạt, ổ cắm; IEC 60297-3-100\n\nMã hàng:\n• VVR11566O: Data Center Cabinet 15U (600×600×750 mm W×D×H)\n• VVR11568O: Data Center Cabinet 15U (600×800×750 mm W×D×H)\n• VVR115610O: Data Center Cabinet 15U (600×1000×750 mm W×D×H)\n• VVR12066S: Data Center Cabinet 20U (600×600×1056 mm W×D×H)\n• VVR12068S: Data Center Cabinet 20U (600×800×1056 mm W×D×H)\n• VVR12068S: Data Center Cabinet 20U (600×1000×1056 mm W×D×H)\n• VVR12766S: Data Center Cabinet 27U (600×600×1355 mm W×D×H)\n• VVR12768S: Data Center Cabinet 27U (600×800×1355 mm W×D×H)\n• VVR127610S: Data Center Cabinet 27U (600×1000×1355 mm W×D×H)\n• VVR13666S: Data Center Cabinet 36U (600×600×1760 mm W×D×H)\n• VVR13668S: Data Center Cabinet 36U (600×800×1760 mm W×D×H)\n• VVR136610S: Data Center Cabinet 36U (600×1000×1760 mm W×D×H)\n• VVR14266S: Data Center Cabinet 42U (600×600×2020 mm W×D×H)\n• VVR14268S: Data Center Cabinet 42U (600×800×2020 mm W×D×H)\n• VVR142610S: Data Center Cabinet 42U (600×1000×2020 mm W×D×H)\n• VVR14288S: Data Center Cabinet 42U (800×800×2020 mm W×D×H)\n• VVR142810S: Data Center Cabinet 42U (800×1000×2020 mm W×D×H)",
@@ -1537,7 +1537,7 @@ export const products: CatalogProduct[] = [
       "VV-S-01",
       "VV-S-02"
     ],
-    "category": "9. Hộp ELV (multimedia box)",
+    "category": "Hộp ELV (multimedia box)",
     "brand": "VIVAIO",
     "description": "Hộp kỹ thuật âm tường / nổi cho ONU, modem FTTx; dòng VV-O có sẵn ổ cắm 220V và ODF 4FO.",
     "specification": "SPCC 1.0mm, nắp ABS/PC, trắng sữa; cho FTTx, ONU modem\n\nMã hàng:\n• VV-S-01: ELV Box VV-S-01 (underwall) – 270*180*80 / 280*195*100 mm – 2.5 U\n• VV-S-02: ELV Box VV-S-02 (on wall) – 280*195*80 / 280*195*100 mm – 2.5 U",
@@ -1559,7 +1559,7 @@ export const products: CatalogProduct[] = [
       "VV-O-02",
       "VV-O-03"
     ],
-    "category": "9. Hộp ELV (multimedia box)",
+    "category": "Hộp ELV (multimedia box)",
     "brand": "VIVAIO",
     "description": "Hộp kỹ thuật âm tường / nổi cho ONU, modem FTTx; dòng VV-O có sẵn ổ cắm 220V và ODF 4FO.",
     "specification": "SPCC 1.0mm; có ổ cắm 220V và ODF 4FO\n\nMã hàng:\n• VV-O-01: ELV Box VV-O-01 (Under Wall) – 300*250*120 / 320*275*140 – 1.5 U\n• VV-O-02: ELV Box VV-O-02 (On Wall) – 316*265*120 / 320*275*140 – 2.0 U\n• VV-O-03: ELV Box VV-O-03 (On Wall) – 300*230*120 / 305*235*140 – 1.0 U",
@@ -1581,7 +1581,7 @@ export const products: CatalogProduct[] = [
       "VVB1F162",
       "VVB1F182"
     ],
-    "category": "10. Cáp tín hiệu (cáp loa, cáp điều khiển, cáp chống cháy)",
+    "category": "Cáp tín hiệu (cáp loa, cáp điều khiển, cáp chống cháy)",
     "brand": "VIVAIO",
     "description": "Cáp loa / điều khiển an ninh chống nhiễu và cáp chống cháy cách điện silicone cho hệ báo cháy.",
     "specification": "2 lõi đồng 14AWG, cách điện PVC, chống nhiễu AL Foil 100%, vỏ PVC xám, OD 6.5 ±0.3 mm\n\nMã hàng:\n• VVB1F142: VIVAIO Speaker/Security Control Cable 14AWG\n• VVB1F162: VIVAIO Speaker/Security Control Cable 16AWG\n• VVB1F182: VIVAIO Speaker/Security Control Cable 18AWG",
@@ -1602,7 +1602,7 @@ export const products: CatalogProduct[] = [
       "VVB2F215",
       "VVB2F210"
     ],
-    "category": "10. Cáp tín hiệu (cáp loa, cáp điều khiển, cáp chống cháy)",
+    "category": "Cáp tín hiệu (cáp loa, cáp điều khiển, cáp chống cháy)",
     "brand": "VIVAIO",
     "description": "Cáp loa / điều khiển an ninh chống nhiễu và cáp chống cháy cách điện silicone cho hệ báo cháy.",
     "specification": "2 lõi đồng, cách điện Silicone, chống nhiễu Polyester Tape + AL Foil, vỏ LSZH màu cam; IEC60331/IEC60754/IEC61034/BS6387\n\nMã hàng:\n• VVB2F225: VIVAIO Fire Resistant Cable Shielded 2x2.5mm2 (LSZH)\n• VVB2F215: VIVAIO Fire Resistant Cable Shielded 2x1.5mm2 (LSZH)\n• VVB2F210: VIVAIO Fire Resistant Cable Shielded 2x1.0mm2 (LSZH)",

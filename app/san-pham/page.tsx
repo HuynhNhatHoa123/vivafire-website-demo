@@ -8,6 +8,164 @@
   import { products } from "@/data/products";
 
   const ALL_CATEGORIES = "Tất cả sản phẩm";
+  const ALL_BRANDS = "Tất cả thương hiệu";
+
+  // 9 thương hiệu hiển thị trong bộ lọc
+  const BRANDS = [
+    "VIVAFIRE",
+    "VIVADOORS",
+    "VIVAIO",
+    "VIVATEK",
+    "VIVAPARKING",
+    "VIVA PA",
+    "VIVACOMMS",
+    "COMELIT",
+    "SANJIANG",
+  ];
+
+  // ===== MENU DANH MỤC: 5 nhóm lớn + mục con (theo bảng danh mục website) =====
+  type SubCategory = { code: string; name: string; en: string };
+  type CategoryGroup = {
+    code: string;
+    name: string;
+    en: string;
+    items: SubCategory[];
+  };
+
+  function makeGroup(
+    code: string,
+    name: string,
+    en: string,
+    items: [string, string][]
+  ): CategoryGroup {
+    return {
+      code,
+      name,
+      en,
+      items: items.map(([itemName, itemEn], index) => ({
+        code: `${code}.${index + 1}`,
+        name: itemName,
+        en: itemEn,
+      })),
+    };
+  }
+
+  const CATEGORY_GROUPS: CategoryGroup[] = [
+    makeGroup("1", "Hệ thống báo cháy", "Fire Alarm System", [
+      ["Tủ trung tâm báo cháy", "Fire Alarm Control Panel"],
+      ["Tủ nguồn phụ", "Power Supply Unit"],
+      ["Đầu báo cháy thường", "Conventional Detectors"],
+      ["Đầu báo cháy địa chỉ", "Addressable Detectors"],
+      ["Nút nhấn báo cháy", "Manual Call Point"],
+      ["Chuông, còi, đèn báo cháy", "Bells, Sounders & Strobes"],
+      ["Module", "Modules"],
+      ["Điện thoại khẩn cấp", "Emergency Telephone"],
+      ["Bảng hiển thị báo cháy", "Mimic Panel"],
+      ["Phần mềm giám sát", "Monitoring Software"],
+      ["Thiết bị truyền tin báo cháy", "Fire Alarm Transmitter"],
+      ["Phụ kiện báo cháy", "Accessories"],
+    ]),
+    makeGroup("2", "Hệ thống chữa cháy", "Fire Fighting System", [
+      ["Van", "Valves"],
+      ["Phụ kiện ống thép", "Steel Pipe Fittings"],
+      ["Đầu phun sprinkler", "Sprinklers"],
+      ["Tủ chữa cháy", "Fire Hose Cabinets"],
+      ["Họng nước chữa cháy", "Fire Hose Valves"],
+      ["Cuộn vòi chữa cháy", "Fire Hoses"],
+      ["Lăng phun", "Nozzles"],
+      ["Trụ chữa cháy ngoài nhà", "Fire Hydrants"],
+      ["Bình chữa cháy", "Fire Extinguishers"],
+    ]),
+    makeGroup("3", "Cửa & màng ngăn cháy", "Fire Doors & Fire Curtains", [
+      ["Cửa thép", "Steel Doors"],
+      ["Cửa chống cháy", "Fire-Rated Doors"],
+      ["Cửa cuốn, màng ngăn cháy", "Fire Shutters & Curtains"],
+    ]),
+    makeGroup("4", "Hệ thống điện & điện nhẹ", "Electrical & ELV Systems", [
+      ["Công tắc, ổ cắm", "Switches & Sockets"],
+      ["Thang máng cáp", "Cable Trays & Ladders"],
+      ["Cáp mạng", "Copper Network Cables"],
+      [
+        "Phụ kiện mạng (patch panel, patch cord, nhân mạng, mặt & đế âm)",
+        "Copper Connectivity",
+      ],
+      ["Cáp quang", "Fiber Optic Cables"],
+      ["ODF (hộp phối quang)", "Optical Distribution Frame"],
+      [
+        "Phụ kiện quang (dây nhảy, pigtail, adapter)",
+        "Fiber Connectivity",
+      ],
+      ["Tủ rack", "Rack Cabinets"],
+      ["Hộp ELV (multimedia box)", "ELV Box"],
+      [
+        "Cáp tín hiệu (cáp loa, cáp điều khiển, cáp chống cháy)",
+        "ELV & Fire Resistant Cables",
+      ],
+      ["Hệ thống âm thanh công cộng", "Public Address System"],
+      ["Hệ thống Video Door Phone", "Video Door Phone System"],
+      ["Hệ thống bãi đỗ xe", "Car Parking System"],
+      ["Barrier", "Barrier Gates"],
+      ["Camera quan sát", "CCTV Cameras"],
+    ]),
+    makeGroup(
+      "5",
+      "Hệ thống điều hòa không khí, thông gió",
+      "HVAC System",
+      [
+        ["Motorized Damper", "Motorized Dampers"],
+        ["Damper", "Dampers"],
+        ["Fire Damper", "Fire Dampers"],
+        ["Miệng gió, Louver, VCD", "Air Grilles, Louvers & VCD"],
+        ["Van xả áp PRD, MD", "Pressure Relief Dampers (PRD, MD)"],
+        ["Van 1 chiều NRD", "Non-Return Dampers (NRD)"],
+      ]
+    ),
+  ];
+
+  // Tra cứu: tên danh mục (VN hoặc EN, không dấu) -> mã mục con / mã nhóm
+  const SUB_LOOKUP = new Map<string, string>();
+  const GROUP_LOOKUP = new Map<string, string>();
+
+  function addLookup(map: Map<string, string>, label: string, code: string) {
+    // Thêm cả bản đầy đủ và bản bỏ phần trong ngoặc
+    [label, label.replace(/\s*\(.*\)\s*/g, " ")].forEach((text) => {
+      const key = normalize(text);
+      if (key && !map.has(key)) map.set(key, code);
+    });
+  }
+
+  CATEGORY_GROUPS.forEach((group) => {
+    addLookup(GROUP_LOOKUP, group.name, group.code);
+    addLookup(GROUP_LOOKUP, group.en, group.code);
+
+    group.items.forEach((item) => {
+      addLookup(SUB_LOOKUP, item.name, item.code);
+      addLookup(SUB_LOOKUP, item.en, item.code);
+    });
+  });
+
+  function classifyCategory(category: string | null | undefined): {
+    group: string | null;
+    sub: string | null;
+  } {
+    const key = normalize(category);
+    const sub = SUB_LOOKUP.get(key) ?? null;
+
+    if (sub) return { group: sub.split(".")[0], sub };
+
+    return { group: GROUP_LOOKUP.get(key) ?? null, sub: null };
+  }
+
+  function matchesSelection(
+    category: string | null | undefined,
+    selection: string
+  ) {
+    if (selection === ALL_CATEGORIES) return true;
+
+    const { group, sub } = classifyCategory(category);
+
+    return selection.includes(".") ? sub === selection : group === selection;
+  }
 
   // Chuẩn hóa tiếng Việt để tìm kiếm không phân biệt dấu
   function normalize(value: string | null | undefined) {
@@ -19,25 +177,66 @@
       .replace(/\s+/g, " ");
   }
 
+  // So khớp thương hiệu, bỏ qua khoảng trắng (VIVA PA = VIVAPA)
+  function compactBrand(value: string | null | undefined) {
+    return normalize(value).replace(/\s/g, "");
+  }
+
   export default function ProductsPage() {
     const [search, setSearch] = useState("");
     const [category, setCategory] = useState(ALL_CATEGORIES);
-    const [sort, setSort] = useState("featured");
+    const [brand, setBrand] = useState(ALL_BRANDS);
+    const [sort, setSort] = useState("name");
 
-    // Tự động lấy danh mục từ dữ liệu sản phẩm
-    const categoryOptions = useMemo(
-      () => [
-        ALL_CATEGORIES,
-        ...Array.from(
-          new Set(
-            products
-              .map((product) => product.category?.trim())
-              .filter((value): value is string => Boolean(value))
-          )
-        ).sort((a, b) => a.localeCompare(b, "vi", { numeric: true })),
-      ],
-      []
-    );
+    // Nhóm đang mở rộng trong menu trái
+    const [openGroups, setOpenGroups] = useState<string[]>([]);
+
+    // Đếm số sản phẩm của từng nhóm / mục con
+    const counts = useMemo(() => {
+      const result: Record<string, number> = {};
+      const add = (key: string) => {
+        result[key] = (result[key] ?? 0) + 1;
+      };
+
+      products.forEach((product) => {
+        const { group, sub } = classifyCategory(product.category);
+
+        if (group) add(group);
+        if (sub) add(sub);
+      });
+
+      return result;
+    }, []);
+
+    // Dữ liệu hiển thị cho menu trái
+    const sidebarGroups = CATEGORY_GROUPS.map((group) => ({
+      code: group.code,
+      name: group.name,
+      items: group.items.map((item) => ({ code: item.code, name: item.name })),
+    }));
+
+    // Tên hiển thị của mục đang chọn
+    const getCategoryLabel = (selection: string) => {
+      for (const group of CATEGORY_GROUPS) {
+        if (group.code === selection) return group.name;
+
+        const item = group.items.find((entry) => entry.code === selection);
+        if (item) return item.name;
+      }
+
+      return selection;
+    };
+
+    const toggleGroup = (code: string) =>
+      setOpenGroups((prev) =>
+        prev.includes(code) ? prev.filter((item) => item !== code) : [...prev, code]
+      );
+
+    // Bấm vào nhóm: lọc theo nhóm và mở các mục con
+    const selectGroup = (code: string) => {
+      setCategory(code);
+      setOpenGroups((prev) => (prev.includes(code) ? prev : [...prev, code]));
+    };
 
     // LỌC SẢN PHẨM NGAY KHI GÕ HOẶC CHỌN DANH MỤC
     const filteredProducts = useMemo(() => {
@@ -45,9 +244,12 @@
 
       let result = products.filter((product) => {
         // Kiểm tra danh mục được chọn
-        const matchesCategory =
-          category === ALL_CATEGORIES ||
-          normalize(product.category) === normalize(category);
+        const matchesCategory = matchesSelection(product.category, category);
+
+        // Kiểm tra thương hiệu được chọn
+        const matchesBrand =
+          brand === ALL_BRANDS ||
+          compactBrand(product.brand) === compactBrand(brand);
 
         // Nội dung được phép tìm kiếm
         const searchableText = normalize(
@@ -66,38 +268,23 @@
         const matchesSearch =
           keyword === "" || searchableText.includes(keyword);
 
-        return matchesCategory && matchesSearch;
+        return matchesCategory && matchesBrand && matchesSearch;
       });
 
-      // Sắp xếp kết quả
-      if (sort === "name") {
-        result.sort((a, b) =>
-          normalize(a.name).localeCompare(normalize(b.name), "vi")
-        );
-      } else if (sort === "brand") {
-        result.sort((a, b) =>
-          normalize(a.brand).localeCompare(normalize(b.brand), "vi")
-        );
-      }
+      // Sắp xếp tên sản phẩm A–Z
+      result.sort((a, b) =>
+        normalize(a.name).localeCompare(normalize(b.name), "vi")
+      );
 
       return result;
-    }, [search, category, sort]);
-
-    // Đếm số sản phẩm của từng danh mục
-    const getCategoryCount = (option: string) => {
-      return option === ALL_CATEGORIES
-        ? products.length
-        : products.filter(
-            (product) =>
-              normalize(product.category) === normalize(option)
-          ).length;
-    };
+    }, [search, category, brand]);
 
     // Xóa toàn bộ bộ lọc
     const resetFilters = () => {
       setSearch("");
       setCategory(ALL_CATEGORIES);
-      setSort("featured");
+      setBrand(ALL_BRANDS);
+      setSort("name");
     };
 
     return (
@@ -152,9 +339,7 @@
                   </span>
                 </div>
 
-                <div className="mt-3 border-t border-white/15 pt-3 text-xs leading-5 text-white/60">
-                  Dữ liệu được lấy trực tiếp từ danh mục sản phẩm nội bộ.
-                </div>
+                
               </div>
             </div>
           </div>
@@ -228,35 +413,113 @@
                 </h2>
 
                 <div className="mt-4 max-h-[620px] space-y-1 overflow-y-auto pr-1">
-                  {categoryOptions.map((option) => {
-                    const count = getCategoryCount(option);
+                  {/* TẤT CẢ */}
+                  <button
+                    type="button"
+                    onClick={() => setCategory(ALL_CATEGORIES)}
+                    aria-pressed={category === ALL_CATEGORIES}
+                    className={`flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left text-sm transition ${
+                      category === ALL_CATEGORIES
+                        ? "bg-[#FFF1E3] font-semibold text-[#E66F00]"
+                        : "text-[#5B6472] hover:bg-[#F5F6F8] hover:text-[#E66F00]"
+                    }`}
+                  >
+                    <span className="leading-5">{ALL_CATEGORIES}</span>
+
+                    <span
+                      className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] ${
+                        category === ALL_CATEGORIES
+                          ? "bg-white text-[#E66F00]"
+                          : "text-[#8A919C]"
+                      }`}
+                    >
+                      {products.length}
+                    </span>
+                  </button>
+
+                  {/* CÁC NHÓM LỚN */}
+                  {sidebarGroups.map((group) => {
+                    const isOpen = openGroups.includes(group.code);
+                    const isActive = category === group.code;
 
                     return (
-                      <button
-                        type="button"
-                        key={option}
-                        onClick={() => setCategory(option)}
-                        aria-pressed={category === option}
-                        className={`flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left text-sm transition ${
-                          category === option
-                            ? "bg-[#FFF1E3] font-semibold text-[#E66F00]"
-                            : "text-[#5B6472] hover:bg-[#F5F6F8] hover:text-[#E66F00]"
-                        }`}
-                      >
-                        <span className="leading-5">
-                          {option}
-                        </span>
-
-                        <span
-                          className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] ${
-                            category === option
-                              ? "bg-white text-[#E66F00]"
-                              : "text-[#8A919C]"
+                      <div key={group.code}>
+                        <div
+                          className={`flex items-center rounded-lg transition ${
+                            isActive ? "bg-[#FFF1E3]" : "hover:bg-[#F5F6F8]"
                           }`}
                         >
-                          {count}
-                        </span>
-                      </button>
+                          <button
+                            type="button"
+                            onClick={() => selectGroup(group.code)}
+                            aria-pressed={isActive}
+                            className={`flex min-w-0 flex-1 items-center justify-between gap-3 px-3 py-2.5 text-left text-sm ${
+                              isActive
+                                ? "font-semibold text-[#E66F00]"
+                                : "font-semibold text-[#19202B] hover:text-[#E66F00]"
+                            }`}
+                          >
+                            <span className="leading-5">{group.name}</span>
+
+                            <span
+                              className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] font-normal ${
+                                isActive
+                                  ? "bg-white text-[#E66F00]"
+                                  : "text-[#8A919C]"
+                              }`}
+                            >
+                              {counts[group.code] ?? 0}
+                            </span>
+                          </button>
+
+                          {group.items.length > 0 && (
+                            <button
+                              type="button"
+                              onClick={() => toggleGroup(group.code)}
+                              aria-expanded={isOpen}
+                              aria-label={`${isOpen ? "Thu gọn" : "Mở rộng"} ${group.name}`}
+                              className="shrink-0 px-2.5 py-2.5 text-[10px] text-[#8A919C] transition hover:text-[#E66F00]"
+                            >
+                              {isOpen ? "▲" : "▼"}
+                            </button>
+                          )}
+                        </div>
+
+                        {/* MỤC CON */}
+                        {isOpen && group.items.length > 0 && (
+                          <div className="ml-3 mt-1 space-y-0.5 border-l border-[#E3E6EB] pl-2">
+                            {group.items.map((item) => {
+                              const isItemActive = category === item.code;
+
+                              return (
+                                <button
+                                  type="button"
+                                  key={item.code}
+                                  onClick={() => setCategory(item.code)}
+                                  aria-pressed={isItemActive}
+                                  className={`flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-[13px] transition ${
+                                    isItemActive
+                                      ? "bg-[#FFF1E3] font-semibold text-[#E66F00]"
+                                      : "text-[#5B6472] hover:bg-[#F5F6F8] hover:text-[#E66F00]"
+                                  }`}
+                                >
+                                  <span className="leading-5">{item.name}</span>
+
+                                  <span
+                                    className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] ${
+                                      isItemActive
+                                        ? "bg-white text-[#E66F00]"
+                                        : "text-[#8A919C]"
+                                    }`}
+                                  >
+                                    {counts[item.code] ?? 0}
+                                  </span>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        )}
+                      </div>
                     );
                   })}
                 </div>
@@ -288,7 +551,7 @@
                   <h2 className="text-xl font-semibold tracking-tight text-[#19202B] sm:text-2xl">
                     {category === ALL_CATEGORIES
                       ? "Thiết bị & vật tư"
-                      : category}
+                      : getCategoryLabel(category)}
                   </h2>
 
                   <p className="mt-1.5 text-sm text-[#7A8490]">
@@ -296,7 +559,7 @@
                   </p>
                 </div>
 
-                <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center gap-3">
                   <label
                     htmlFor="sort-products"
                     className="shrink-0 text-sm text-[#6B7280]"
@@ -310,15 +573,34 @@
                     onChange={(event) => setSort(event.target.value)}
                     className="min-w-40 rounded-lg border border-[#E3E6EB] bg-white px-3 py-2.5 text-sm text-[#374151] outline-none focus:border-[#FF8B14] focus:ring-4 focus:ring-[#FF8B14]/10"
                   >
-                    <option value="featured">Theo danh mục gốc</option>
                     <option value="name">Tên sản phẩm A–Z</option>
-                    <option value="brand">Thương hiệu A–Z</option>
+                  </select>
+
+                  <label
+                    htmlFor="filter-brand"
+                    className="shrink-0 text-sm text-[#6B7280]"
+                  >
+                    Thương hiệu
+                  </label>
+
+                  <select
+                    id="filter-brand"
+                    value={brand}
+                    onChange={(event) => setBrand(event.target.value)}
+                    className="min-w-40 rounded-lg border border-[#E3E6EB] bg-white px-3 py-2.5 text-sm text-[#374151] outline-none focus:border-[#FF8B14] focus:ring-4 focus:ring-[#FF8B14]/10"
+                  >
+                    <option value={ALL_BRANDS}>{ALL_BRANDS}</option>
+                    {BRANDS.map((item) => (
+                      <option key={item} value={item}>
+                        {item}
+                      </option>
+                    ))}
                   </select>
                 </div>
               </div>
 
               {/* HIỂN THỊ DANH MỤC ĐANG CHỌN */}
-              {(category !== ALL_CATEGORIES || search.trim()) && (
+              {(category !== ALL_CATEGORIES || brand !== ALL_BRANDS || search.trim()) && (
                 <div className="mt-4 flex flex-wrap items-center gap-2">
                   <span className="text-xs text-[#7A8490]">
                     Đang lọc:
@@ -326,11 +608,24 @@
 
                   {category !== ALL_CATEGORIES && (
                     <span className="inline-flex items-center gap-2 rounded-full bg-[#FFF1E3] px-3 py-1.5 text-xs font-semibold text-[#E66F00]">
-                      {category}
+                      {getCategoryLabel(category)}
                       <button
                         type="button"
                         onClick={() => setCategory(ALL_CATEGORIES)}
                         aria-label="Bỏ lọc danh mục"
+                      >
+                        ✕
+                      </button>
+                    </span>
+                  )}
+
+                  {brand !== ALL_BRANDS && (
+                    <span className="inline-flex items-center gap-2 rounded-full bg-[#FFF1E3] px-3 py-1.5 text-xs font-semibold text-[#E66F00]">
+                      {brand}
+                      <button
+                        type="button"
+                        onClick={() => setBrand(ALL_BRANDS)}
+                        aria-label="Bỏ lọc thương hiệu"
                       >
                         ✕
                       </button>
@@ -714,7 +1009,7 @@
       </span>
 
       <span>
-        Danh mục sản phẩm · Catalogue nội bộ
+        Danh mục sản phẩm
       </span>
     </div>
   </div>
